@@ -39,6 +39,10 @@ class ChartActivity : AppCompatActivity() {
         b.pieChart.legend.textColor = Color.WHITE
         b.pieChart.legend.isWordWrapEnabled = true
         b.pieChart.legend.form = com.github.mikephil.charting.components.Legend.LegendForm.CIRCLE
+
+        b.pieChart.setExtraOffsets(20f, 16f, 20f, 24f)
+        b.pieChart.holeRadius = 58f
+        b.pieChart.transparentCircleRadius = 62f
     }
 
     override fun onResume() {
@@ -80,9 +84,14 @@ class ChartActivity : AppCompatActivity() {
                 yValuePosition = PieDataSet.ValuePosition.OUTSIDE_SLICE
                 xValuePosition = PieDataSet.ValuePosition.OUTSIDE_SLICE
 
+
                 valueLinePart1Length = 0.45f
                 valueLinePart2Length = 0.35f
                 valueLineWidth = 2f
+
+                valueLinePart1Length = 0.35f
+                valueLinePart2Length = 0.25f
+                valueLinePart1OffsetPercentage = 80f
 
                 // >>> Ini yang penting buat dark mode <<<
                 valueLineColor = Color.WHITE
