@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / Accent -->
+    <color name="brand_primary">#6C4DFF</color>
+    <color name="brand_primary_container">#E6E0FF</color>
+
+    <!-- Light palette -->
+    <color name="app_background">#F6F7FB</color>
+    <color name="app_surface">#FFFFFF</color>
+    <color name="app_surface_2">#F0F2F8</color>
+    <color name="app_on_surface">#14141A</color>
+    <color name="app_on_surface_muted">#6B6B78</color>
+    <color name="app_outline">#D8D9E2</color>
+
+    <!-- Status -->
+    <color name="status_good">#1F9D55</color>
+    <color name="status_warn">#C77D00</color>
+    <color name="status_bad">#D64545</color>
+
+    <!-- Basic -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

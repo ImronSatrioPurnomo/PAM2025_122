@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="12dp"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RadioGroup
+        android:id="@+id/rgReason"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/rbUrgent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Urgent / Kebutuhan mendesak"/>
+
+        <RadioButton
+            android:id="@+id/rbWant"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Keinginan / Lifestyle"/>
+    </RadioGroup>
+
+    <EditText
+        android:id="@+id/etReasonNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Catatan alasan (WAJIB)"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

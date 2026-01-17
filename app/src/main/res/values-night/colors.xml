@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accent (elegant purple) -->
+    <color name="brand_primary">#7C5CFF</color>
+    <color name="brand_primary_container">#2A2350</color>
+
+    <!-- Elegant dark (navy) -->
+    <color name="app_background">#0B0D14</color>
+    <color name="app_surface">#121526</color>
+    <color name="app_surface_2">#171B31</color>
+
+    <!-- Text -->
+    <color name="app_on_surface">#EEF0FF</color>
+    <color name="app_on_surface_muted">#A9B0D0</color>
+
+    <!-- Outline / divider -->
+    <color name="app_outline">#23284A</color>
+
+    <!-- Status -->
+    <color name="status_good">#3EE089</color>
+    <color name="status_warn">#FFB020</color>
+    <color name="status_bad">#FF5C5C</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
