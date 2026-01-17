@@ -29,12 +29,16 @@ class ChartActivity : AppCompatActivity() {
 
         b.pieChart.description.isEnabled = false
         b.pieChart.setUsePercentValues(true)
-        b.pieChart.setDrawEntryLabels(false) // label kategori kita taruh di luar via ValuePosition
+        b.pieChart.setDrawEntryLabels(false)
         b.pieChart.setHoleColor(Color.TRANSPARENT)
+        b.pieChart.setTransparentCircleColor(Color.TRANSPARENT)
 
-        // Legend
+        // Legend biar kebaca di dark
         b.pieChart.legend.isEnabled = true
         b.pieChart.legend.textSize = 12f
+        b.pieChart.legend.textColor = Color.WHITE
+        b.pieChart.legend.isWordWrapEnabled = true
+        b.pieChart.legend.form = com.github.mikephil.charting.components.Legend.LegendForm.CIRCLE
     }
 
     override fun onResume() {
@@ -59,7 +63,7 @@ class ChartActivity : AppCompatActivity() {
             val entries = rows.map { PieEntry(it.total.toFloat(), it.category) }
 
             val dataSet = PieDataSet(entries, "Kategori").apply {
-                // Palette kontras (lebih kebaca buat deuteranopia daripada warna mirip2)
+                // Palette kontras (aman buat deuteranopia dibanding warna mirip2)
                 colors = listOf(
                     Color.parseColor("#1F77B4"), // biru
                     Color.parseColor("#FF7F0E"), // oranye
@@ -72,17 +76,18 @@ class ChartActivity : AppCompatActivity() {
                     Color.parseColor("#17BECF")  // cyan
                 )
 
-                // Label & persen di luar slice biar gak ngandelin warna
+                // Value (persen) di luar slice
                 yValuePosition = PieDataSet.ValuePosition.OUTSIDE_SLICE
                 xValuePosition = PieDataSet.ValuePosition.OUTSIDE_SLICE
 
                 valueLinePart1Length = 0.45f
                 valueLinePart2Length = 0.35f
                 valueLineWidth = 2f
-                valueLineColor = Color.DKGRAY
 
+                // >>> Ini yang penting buat dark mode <<<
+                valueLineColor = Color.WHITE
+                valueTextColor = Color.WHITE
                 valueTextSize = 12f
-                valueTextColor = Color.DKGRAY
 
                 sliceSpace = 2f
                 selectionShift = 6f
@@ -91,6 +96,8 @@ class ChartActivity : AppCompatActivity() {
             val data = PieData(dataSet).apply {
                 setDrawValues(true)
                 setValueFormatter(PercentFormatter(b.pieChart))
+                setValueTextColor(Color.WHITE)     // jaga2 kalau dataset ke-override
+                setValueTextSize(12f)
             }
 
             b.pieChart.data = data
